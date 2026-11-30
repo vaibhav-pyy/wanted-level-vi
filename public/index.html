@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2b1660">
+  <title>WANTED LEVEL VI · Evolve.AI × NHCE</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/home.css">
+</head>
+<body class="bg-sunset streaks palms home">
+  <header class="home-top">
+    <span class="logo-slot" data-logo="/assets/logos/nhce.png" data-fallback="NEW HORIZON · NHCE"></span>
+    <span class="logo-slot" data-logo="/assets/logos/evolve.png" data-fallback="EVOLVE.AI"></span>
+  </header>
+
+  <main class="home-main">
+    <section class="hero">
+      <div class="title-frame">
+        <h1 class="display neon-text">Wanted<br>Level</h1>
+        <div class="six display">VI</div>
+      </div>
+      <div class="hero-stars" id="heroStars"></div>
+      <p class="hero-date h-head" id="eventDate">ON 23.11.26</p>
+    </section>
+
+    <section class="rounds-strip">
+      <div class="neon-head"><span class="neon-rule"></span><h2 class="display grad-title">Rounds</h2><span class="neon-rule"></span></div>
+      <div class="rounds">
+        <div><span class="pink-label">Round 1:</span><b>Mission Mayhem</b><small>Cops vs Robbers mini-games</small></div>
+        <div><span class="pink-label">Round 2:</span><b>Grand Theft Auto</b><small>Build a 3D GTA-style NPC</small></div>
+        <div><span class="pink-label">Final:</span><b>Project Blackbox</b><small>Jailbreak the NPC · campus hunt</small></div>
+      </div>
+      <div class="meta">
+        <div><span class="pink-label">Date &amp; Time</span><b id="eventWhen">23 November 2026 | 2:30 PM</b></div>
+        <div><span class="pink-label">Location</span><b id="eventVenue">Indoor Basketball Court</b></div>
+      </div>
+    </section>
+
+    <section class="logins">
+      <form class="mission login-card" id="crewLogin" autocomplete="off">
+        <h2 class="h-head"><span class="gold">▶</span> Crew login</h2>
+        <p class="muted">Username = your <b>team name</b> · Password = your registration <b>Pass ID</b>.</p>
+        <label class="field"><span>Team name</span><input class="input" name="username" required maxlength="60" placeholder="e.g. Vice Vipers" autocomplete="username" autocapitalize="off" spellcheck="false"></label>
+        <label class="field"><span>Pass ID</span><input class="input code" name="password" required maxlength="40" type="password" placeholder="e.g. WL6-1415" autocomplete="current-password" autocapitalize="characters" spellcheck="false"></label>
+        <button class="btn gold block" type="submit">Enter the city</button>
+      </form>
+      <form class="mission login-card hq" id="hqLogin" autocomplete="off">
+        <h2 class="h-head"><span class="pink">■</span> HQ login</h2>
+        <p class="muted">Organisers &amp; judges only.</p>
+        <label class="field"><span>Username</span><input class="input" name="username" required maxlength="60" autocomplete="username"></label>
+        <label class="field"><span>Password</span><input class="input" name="password" type="password" required maxlength="200" autocomplete="current-password"></label>
+        <button class="btn block" type="submit">Open control room</button>
+      </form>
+    </section>
+
+    <footer class="home-foot">
+      <div id="contacts" class="muted"></div>
+      <div class="dim">Organised by Evolve.AI — Department of AI &amp; ML, New Horizon College of Engineering</div>
+    </footer>
+  </main>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

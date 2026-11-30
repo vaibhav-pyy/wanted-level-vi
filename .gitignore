@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# runtime data: database, uploads, session secret, backups (contains participant data)
+data/
+
+# local config and secrets
+.env
+.env.*
+!.env.example
+
+# tooling / OS
+graphify-out/
+.claude/
+*.log
+.DS_Store
+Thumbs.db

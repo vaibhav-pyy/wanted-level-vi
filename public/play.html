@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#160a30">
+  <title>WANTED LEVEL VI · Crew</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/play.css">
+</head>
+<body class="bg-night streaks play">
+  <div class="loading-screen" id="loading">
+    <div class="display neon-text">Wanted<br>Level VI</div>
+    <div id="loadStars"></div>
+    <div class="loading-bar"><i></i></div>
+    <p class="loading-tip h-head" id="loadTip"></p>
+  </div>
+
+  <header class="hud" id="hud">
+    <div class="hud-left">
+      <span class="hud-mark display">WL<span class="grad-title">VI</span></span>
+      <span id="hudCrew"></span>
+    </div>
+    <div class="hud-stars" id="hudStars" title="Project Blackbox progress"></div>
+    <div class="hud-right">
+      <span id="hudRank" class="badge gold hidden"></span>
+      <span id="hudConn" class="conn" title="Live connection"></span>
+      <button class="icon-btn" id="logout" title="Sign out" aria-label="Sign out">⏻</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" role="tablist">
+    <button data-tab="briefing" role="tab">Briefing</button>
+    <button data-tab="round1" role="tab">R1 · Mayhem</button>
+    <button data-tab="round2" role="tab">R2 · AI Character</button>
+    <button data-tab="blackbox" role="tab">Project Blackbox</button>
+    <button data-tab="standings" role="tab">Standings</button>
+  </nav>
+
+  <div class="offline-bar" role="status">📶 Offline · reconnecting… Your progress is safe on the server.</div>
+  <button class="r2-strip hidden" id="r2Strip" type="button" aria-live="off"></button>
+  <main id="view" class="play-main"></main>
+  <script type="module" src="/js/play.js"></script>
+</body>
+</html>
